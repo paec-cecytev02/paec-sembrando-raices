@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PAEC — Sembrando Raíces | CECyTEV 02 Papantla</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ENREDADERAS LATERALES FIJAS + SU VAINILLA PNG FLOTANTE -->
+  <div class="side-botanical side-left" aria-hidden="true">
+    <svg class="vine-decor" viewBox="0 0 120 600" fill="none">
+      <path class="vine-scroll-path" d="M12,0 C65,115 -12,235 45,355 C92,455 15,525 28,600" stroke="#2E6F40" stroke-width="3.5" stroke-linecap="round"/>
+      <path class="sway-leaf" style="transform-origin: 36px 110px;" d="M36,110 C68,92 88,118 62,138 C45,150 35,126 36,110 Z" fill="#3A8E52"/>
+      <path class="sway-leaf delay-1" style="transform-origin: 22px 250px;" d="M22,250 C-8,232 -16,262 10,278 C26,286 25,264 22,250 Z" fill="#2E6F40"/>
+    </svg>
+    <img src="assets/img/vainilla.png" alt="" class="floating-vanilla fv-left vanilla-asset" />
+  </div>
+
+  <div class="side-botanical side-right" aria-hidden="true">
+    <svg class="vine-decor" viewBox="0 0 120 600" fill="none">
+      <path class="vine-scroll-path" d="M108,0 C55,125 128,245 70,365 C24,465 104,535 88,600" stroke="#2E6F40" stroke-width="3.5" stroke-linecap="round"/>
+      <path class="sway-leaf delay-1" style="transform-origin: 82px 125px;" d="M82,125 C48,108 32,135 58,152 C75,162 83,140 82,125 Z" fill="#3A8E52"/>
+      <path class="sway-leaf" style="transform-origin: 95px 270px;" d="M95,270 C125,252 132,282 105,298 C90,306 92,284 95,270 Z" fill="#2E6F40"/>
+    </svg>
+    <img src="assets/img/vainilla.png" alt="" class="floating-vanilla fv-right vanilla-asset" />
+  </div>
+
+  <!-- NAVBAR FIJO CON ENREDADERA Y VAINILLAS PNG COLGANTES -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-group nav-left">
+        <a href="#inicio" class="brand">
+          <img src="assets/img/vainilla.png" alt="Vainilla PAEC" class="brand-vanilla-img vanilla-asset" />
+          <span class="brand-badge">PAEC</span>
+          <span class="brand-name">CECyTEV 02</span>
+        </a>
+
+        <nav class="nav-links" id="nav-links">
+          <!-- Raíces animadas al abrir el menú hamburguesa -->
+          <svg class="mobile-roots-svg" viewBox="0 0 360 260" preserveAspectRatio="none" aria-hidden="true">
+            <path class="root-branch" d="M40,0 C45,60 25,110 38,180 C44,215 30,240 24,260" stroke="#4CAF50" stroke-width="2.5" fill="none"/>
+            <path class="root-branch" d="M38,45 C90,65 160,55 240,72" stroke="#D4AF37" stroke-width="1.8" fill="none"/>
+            <path class="root-branch" d="M34,105 C105,120 185,108 275,125" stroke="#4CAF50" stroke-width="1.8" fill="none"/>
+            <path class="root-branch" d="M38,165 C115,180 190,168 260,185" stroke="#D4AF37" stroke-width="1.8" fill="none"/>
+            <path class="root-branch" d="M35,215 C95,230 165,222 230,238" stroke="#4CAF50" stroke-width="1.8" fill="none"/>
+          </svg>
+
+          <a href="#cronica" class="nav-item">
+            <img src="assets/img/vainilla.png" alt="" class="menu-vanilla-icon vanilla-asset" aria-hidden="true" />
+            <span>Crónica</span>
+          </a>
+          <a href="#participantes" class="nav-item">
+            <img src="assets/img/vainilla.png" alt="" class="menu-vanilla-icon vanilla-asset" aria-hidden="true" />
+            <span>Comunidad</span>
+          </a>
+          <a href="#galeria" class="nav-item">
+            <img src="assets/img/vainilla.png" alt="" class="menu-vanilla-icon vanilla-asset" aria-hidden="true" />
+            <span>Galería</span>
+          </a>
+          <a href="#videos" class="nav-item">
+            <img src="assets/img/vainilla.png" alt="" class="menu-vanilla-icon vanilla-asset" aria-hidden="true" />
+            <span>Videos</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="nav-group nav-right">
+        <span class="nav-motto">Raíces del Totonacapan</span>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Guía de vainilla en el borde inferior del menú fijo -->
+    <svg class="navbar-vine-border" viewBox="0 0 1440 36" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,4 Q180,16 360,4 T720,4 T1080,4 T1440,4" stroke="#4CAF50" stroke-width="2.5" fill="none"/>
+      <path d="M0,6 Q240,-2 480,8 T960,6 T1440,6" stroke="#D4AF37" stroke-width="1.5" fill="none" opacity="0.85"/>
+      <path class="sway-leaf" style="transform-origin: 120px 6px;" d="M120,6 C135,14 132,26 118,22 C110,18 115,10 120,6 Z" fill="#4CAF50"/>
+      <path class="sway-pod" style="transform-origin: 360px 5px;" d="M360,5 Q365,20 358,32" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+      <path class="sway-leaf delay-1" style="transform-origin: 540px 7px;" d="M540,7 C556,15 552,27 538,23 C530,19 535,11 540,7 Z" fill="#3A8E52"/>
+      <path class="sway-pod delay-1" style="transform-origin: 840px 5px;" d="M840,5 Q845,21 837,33" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+      <path class="sway-leaf delay-2" style="transform-origin: 1040px 6px;" d="M1040,6 C1056,14 1052,26 1038,22 C1030,18 1035,10 1040,6 Z" fill="#4CAF50"/>
+      <path class="sway-pod" style="transform-origin: 1310px 5px;" d="M1310,5 Q1315,20 1308,32" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <p class="hero-kicker">Programa Aula, Escuela y Comunidad • Papantla, Ver.</p>
+      <h1 class="hero-title">
+        <span class="converge-left">Sembrando Vida</span>
+        <span class="converge-center">&amp;</span>
+        <span class="converge-right">Oro Verde</span>
+      </h1>
+      <p class="hero-subtitle">
+        Crónica digital de nuestra jornada de reforestación escolar, cultivo técnico de vainilla y vinculación comunitaria.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#cronica" class="btn btn-primary btn-vine">
+          <svg class="btn-vine-svg" viewBox="0 0 240 64" preserveAspectRatio="none" aria-hidden="true">
+            <path class="btn-vine-path" d="M6,32 C6,10 30,4 75,4 L165,4 C210,4 234,10 234,32" stroke="#2E6F40" stroke-width="2.5" fill="none"/>
+            <path class="btn-vine-path" d="M234,32 C234,54 210,60 165,60 L75,60 C30,60 6,54 6,32" stroke="#3E2723" stroke-width="2" fill="none"/>
+          </svg>
+          <span>Explorar Línea del Tiempo</span>
+          <img src="assets/img/vainilla.png" alt="" class="btn-vanilla-icon vanilla-asset" aria-hidden="true" />
+        </a>
+
+        <a href="#galeria" class="btn btn-outline btn-vine">
+          <svg class="btn-vine-svg" viewBox="0 0 240 64" preserveAspectRatio="none" aria-hidden="true">
+            <path class="btn-vine-path" d="M6,32 C6,10 30,4 75,4 L165,4 C210,4 234,10 234,32" stroke="#D4AF37" stroke-width="2.2" fill="none"/>
+            <path class="btn-vine-path" d="M234,32 C234,54 210,60 165,60 L75,60 C30,60 6,54 6,32" stroke="#4CAF50" stroke-width="2" fill="none"/>
+          </svg>
+          <span>Ver Archivo Fotográfico</span>
+        </a>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-number" data-target="48">0</span>
+          <span class="stat-label">Evidencias Capturadas</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="4">0</span>
+          <span class="stat-label">Zonas Intervenidas</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="6">0</span>
+          <span class="stat-label">Cápsulas en Video</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LÍNEA DEL TIEMPO CON RAMA RODEADA DE ENREDADERA Y VAINILLAS PNG -->
+  <section class="section timeline-section" id="cronica">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Bitácora de la Jornada</span>
+        <h2 class="section-title">Ruta de Acción PAEC</h2>
+        <div class="ornament-divider">
+          <span></span>
+          <img src="assets/img/vainilla.png" alt="" class="divider-vanilla vanilla-asset" aria-hidden="true" />
+          <span></span>
+        </div>
+        <p class="section-desc">Cuatro frentes simultáneos de trabajo ambiental dentro y fuera de nuestra institución.</p>
+      </div>
+
+      <div class="timeline" id="timeline-container">
+        <!-- Rama tutor central rodeada de liana animada -->
+        <div class="timeline-stem-wrap" aria-hidden="true">
+          <div class="timeline-branch-core"></div>
+          <svg class="timeline-vine-svg" viewBox="0 0 100 1000" preserveAspectRatio="none">
+            <path class="timeline-vine-weave" d="M50,0 C90,70 10,140 50,210 C90,280 10,350 50,420 C90,490 10,560 50,630 C90,700 10,770 50,840 C90,910 20,960 50,1000" stroke="#2E6F40" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+            <path class="timeline-vine-weave" d="M50,0 C15,85 85,170 50,255 C15,340 85,425 50,510 C15,595 85,680 50,765 C15,850 85,930 50,1000" stroke="#4CAF50" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.85"/>
+            <path class="sway-leaf" style="transform-origin: 72px 80px;" d="M72,80 C95,68 98,92 76,98 C66,100 68,86 72,80 Z" fill="#2E6F40"/>
+            <path class="sway-leaf delay-1" style="transform-origin: 26px 320px;" d="M26,320 C4,308 2,332 24,338 C34,340 32,326 26,320 Z" fill="#3A8E52"/>
+            <path class="sway-leaf delay-2" style="transform-origin: 74px 560px;" d="M74,560 C96,548 98,572 76,578 C66,580 68,566 74,560 Z" fill="#2E6F40"/>
+            <path class="sway-leaf delay-1" style="transform-origin: 28px 820px;" d="M28,820 C6,808 4,832 26,838 C36,840 34,826 28,820 Z" fill="#3A8E52"/>
+          </svg>
+        </div>
+
+        <article class="timeline-item" data-side="left" data-cat="inauguracion">
+          <div class="timeline-node">
+            <img src="assets/img/vainilla.png" alt="" class="node-vanilla vanilla-asset" aria-hidden="true" />
+            <span>01</span>
+          </div>
+          <div class="timeline-card">
+            <span class="phase-badge">Fase Inaugural</span>
+            <h3>Acto de Apertura y Vinculación</h3>
+            <p>Reunión de la comunidad estudiantil, cuerpo docente y autoridades del plantel junto a representantes de <strong>Sembrando Vida</strong> para establecer los objetivos ecológicos de la jornada.</p>
+          </div>
+          <aside class="timeline-aside">
+            <div class="aside-badge">
+              <img src="assets/img/vainilla.png" alt="" class="inline-vanilla vanilla-asset" aria-hidden="true" />
+              <span>Punto de Partida</span>
+            </div>
+            <p>Alineación institucional y arranque del trabajo colaborativo en el CECyTEV Plantel 02.</p>
+            <a href="#galeria" class="aside-link" data-jump-filter="inauguracion">Ver fotos de Inauguración →</a>
+          </aside>
+        </article>
+
+        <article class="timeline-item" data-side="right" data-cat="vainilla">
+          <div class="timeline-node">
+            <img src="assets/img/vainilla.png" alt="" class="node-vanilla vanilla-asset" aria-hidden="true" />
+            <span>02</span>
+          </div>
+          <div class="timeline-card">
+            <span class="phase-badge">Zona Alta • Área Verde</span>
+            <h3>Cultivo de Vainilla Totonaca</h3>
+            <p>Ascenso al área verde del plantel para la preparación de suelo orgánico, acondicionamiento de tutores y siembra técnica de esquejes de vainilla.</p>
+          </div>
+          <aside class="timeline-aside">
+            <div class="aside-badge">
+              <img src="assets/img/vainilla.png" alt="" class="inline-vanilla vanilla-asset" aria-hidden="true" />
+              <span>Identidad de Papantla</span>
+            </div>
+            <p>Protección de sombra natural y manejo cuidadoso del esqueje para su arraigo en el area verde del plantel.</p>
+            <a href="#galeria" class="aside-link" data-jump-filter="vainilla">Ver fotos de Vainilla →</a>
+          </aside>
+        </article>
+
+        <article class="timeline-item" data-side="left" data-cat="quintos">
+          <div class="timeline-node">
+            <img src="assets/img/vainilla.png" alt="" class="node-vanilla vanilla-asset" aria-hidden="true" />
+            <span>03</span>
+          </div>
+          <div class="timeline-card">
+            <span class="phase-badge">Aulas y Jardineras</span>
+            <h3>Pulmones Verdes en 5tos Semestres</h3>
+            <p>Intervención de los grupos de quinto semestre en los jardines contiguos a los salones, integrando especies ornamentales y de sombra para mejorar el entorno escolar.</p>
+          </div>
+          <aside class="timeline-aside">
+            <div class="aside-badge">
+              <img src="assets/img/vainilla.png" alt="" class="inline-vanilla vanilla-asset" aria-hidden="true" />
+              <span>Entorno Escolar</span>
+            </div>
+            <p>Transformación de áreas cotidianas en espacios más frescos y agradables para la convivencia.</p>
+            <a href="#galeria" class="aside-link" data-jump-filter="quintos">Ver fotos de 5tos →</a>
+          </aside>
+        </article>
+
+        <article class="timeline-item" data-side="right" data-cat="fuera">
+          <div class="timeline-node">
+            <img src="assets/img/vainilla.png" alt="" class="node-vanilla vanilla-asset" aria-hidden="true" />
+            <span>04</span>
+          </div>
+          <div class="timeline-card">
+            <span class="phase-badge">Impacto Extramuros</span>
+            <h3>Reforestación Fuera del Plantel</h3>
+            <p>Extensión de la labor ambiental más allá de nuestras rejas, sembrando especies en el perímetro exterior para fortalecer la imagen urbana y ecológica del entorno.</p>
+          </div>
+          <aside class="timeline-aside">
+            <div class="aside-badge">
+              <img src="assets/img/vainilla.png" alt="" class="inline-vanilla vanilla-asset" aria-hidden="true" />
+              <span>Vínculo Comunitario</span>
+            </div>
+            <p>El proyecto PAEC trasciende los muros escolares hacia la comunidad de Papantla.</p>
+            <a href="#galeria" class="aside-link" data-jump-filter="fuera">Ver fotos de Fuera →</a>
+          </aside>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTICIPANTES -->
+  <section class="section community-section" id="participantes">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Sinergia Institucional</span>
+        <h2 class="section-title">Protagonistas del Cambio</h2>
+        <div class="ornament-divider">
+          <span></span>
+          <img src="assets/img/vainilla.png" alt="" class="divider-vanilla vanilla-asset" aria-hidden="true" />
+          <span></span>
+        </div>
+        <p class="section-desc">Participación colectiva con enfoque de privacidad cuidada y reconocimiento institucional.</p>
+      </div>
+
+      <div class="community-grid">
+        <div class="role-card">
+          <div class="role-icon">🏛️</div>
+          <h3>Dirección del Plantel</h3>
+          <p>Gestión directiva, respaldo institucional y promoción del enfoque PAEC dentro del plantel.</p>
+        </div>
+        <div class="role-card">
+          <div class="role-icon">
+            <img src="assets/img/vainilla.png" alt="Sembrando Vida" class="role-vanilla-img vanilla-asset" />
+          </div>
+          <h3>Programa Sembrando Vida</h3>
+          <p>Orientación técnica agroforestal, criterios de siembra y acompañamiento en campo.</p>
+        </div>
+        <div class="role-card">
+          <div class="role-icon">📋</div>
+          <h3>Docentes y Personal</h3>
+          <p>Organización de brigadas, logística de insumos y acompañamiento en cada zona asignada.</p>
+        </div>
+        <div class="role-card">
+          <div class="role-icon">🤝</div>
+          <h3>Comunidad Estudiantil</h3>
+          <p>Estudiantes de 5tos semestres y participantes sumando esfuerzo en cerro, aulas y perímetro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="section gallery-section" id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Archivo Visual</span>
+        <h2 class="section-title">Evidencias de la Jornada</h2>
+        <div class="ornament-divider">
+          <span></span>
+          <img src="assets/img/vainilla.png" alt="" class="divider-vanilla vanilla-asset" aria-hidden="true" />
+          <span></span>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="tablist">
+        <button class="filter-btn active" data-filter="todas">Todas</button>
+        <button class="filter-btn" data-filter="inauguracion">Inauguración</button>
+        <button class="filter-btn" data-filter="vainilla">Vainilla (Área Verde)</button>
+        <button class="filter-btn" data-filter="quintos">Zona 5tos</button>
+        <button class="filter-btn" data-filter="fuera">Fuera del Plantel</button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid"></div>
+
+      <div class="gallery-footer">
+        <button class="btn btn-primary btn-vine" id="load-more-btn">
+          <svg class="btn-vine-svg" viewBox="0 0 240 64" preserveAspectRatio="none" aria-hidden="true">
+            <path class="btn-vine-path" d="M6,32 C6,10 30,4 75,4 L165,4 C210,4 234,10 234,32" stroke="#2E6F40" stroke-width="2.5" fill="none"/>
+            <path class="btn-vine-path" d="M234,32 C234,54 210,60 165,60 L75,60 C30,60 6,54 6,32" stroke="#3E2723" stroke-width="2" fill="none"/>
+          </svg>
+          <span>Ver todas las fotografías</span>
+          <img src="assets/img/vainilla.png" alt="" class="btn-vanilla-icon vanilla-asset" aria-hidden="true" />
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS EN GOOGLE DRIVE -->
+  <section class="section videos-section" id="videos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Memoria Audiovisual</span>
+        <h2 class="section-title">Cápsulas en Google Drive</h2>
+        <div class="ornament-divider">
+          <span></span>
+          <img src="assets/img/vainilla.png" alt="" class="divider-vanilla vanilla-asset" aria-hidden="true" />
+          <span></span>
+        </div>
+        <p class="section-desc">Videos organizados en las carpetas "inauguración" y "vainilla" dentro de Google Drive.</p>
+      </div>
+
+      <div class="videos-grid" id="videos-grid"></div>
+
+      <div class="gallery-footer">
+        <a href="https://drive.google.com/drive/folders/1Uwh7PLWwvG5QVcYKmQh63HGkh5vFR3eL?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-vine">
+          <svg class="btn-vine-svg" viewBox="0 0 240 64" preserveAspectRatio="none" aria-hidden="true">
+            <path class="btn-vine-path" d="M6,32 C6,10 30,4 75,4 L165,4 C210,4 234,10 234,32" stroke="#2E6F40" stroke-width="2.5" fill="none"/>
+            <path class="btn-vine-path" d="M234,32 C234,54 210,60 165,60 L75,60 C30,60 6,54 6,32" stroke="#3E2723" stroke-width="2" fill="none"/>
+          </svg>
+          <span>Abrir Carpeta Completa en Drive ↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER ESTILO ARTESANA CON DETALLES BOTÁNICOS -->
+  <footer class="footer-artesana" id="footer">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Proyecto PAEC</h4>
+          <ul>
+            <li><a href="#cronica">Bitácora de la Jornada</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Zonas de Acción</h4>
+          <ul>
+            <li><a href="#galeria" data-jump-filter="inauguracion">Inauguración</a></li>
+            <li><a href="#galeria" data-jump-filter="vainilla">Vainilla (Área Verde)</a></li>
+            <li><a href="#galeria" data-jump-filter="quintos">Zona 5tos Semestres</a></li>
+            <li><a href="#galeria" data-jump-filter="fuera">Fuera del Plantel</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Archivo Multimedia</h4>
+          <ul>
+            <li><a href="#galeria">Galería Fotográfica</a></li>
+            <li><a href="#videos">Carpeta Inauguración</a></li>
+            <li><a href="#videos">Carpeta Vainilla</a></li>
+            <li><a href="https://drive.google.com/drive/folders/1Uwh7PLWwvG5QVcYKmQh63HGkh5vFR3eL?usp=sharing" target="_blank" rel="noopener noreferrer">Carpeta Google Drive ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sede Papantla</h4>
+          <ul class="footer-meta-list">
+            <li>
+              <img src="assets/img/vainilla.png" alt="" class="footer-mini-icon vanilla-asset" aria-hidden="true" />
+              <span>CECyTEV Plantel 02</span>
+            </li>
+            <li><span>📍 Papantla de Olarte, Ver.</span></li>
+            <li><span>🌿 Raíces del Totonacapan</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-divider" />
+
+      <div class="footer-bottom">
+        <a href="#inicio" class="footer-brand-logo">
+          <img src="assets/img/vainilla.png" alt="" class="footer-logo-vanilla vanilla-asset" aria-hidden="true" />
+          <span class="logo-white">PAEC</span><span class="logo-accent">CECyTEV 02</span>
+        </a>
+
+        <div class="footer-legal-links">
+          <a href="#inicio">Inicio</a>
+          <a href="#cronica">Línea del Tiempo</a>
+          <a href="#galeria">Galería</a>
+          <a href="#videos">Videos</a>
+        </div>
+
+        <p class="footer-copy">© 2026 CECyTEV Plantel 02 Papantla.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
